@@ -1,0 +1,225 @@
+/* =========================
+   GLOBAL STYLES
+   ========================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: linear-gradient(180deg, #ffb6c1, #ffe4e9);
+  color: #8b0000;
+  text-align: center;
+}
+
+/* =========================
+   HERO / LANDING PAGE
+   ========================= */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.name {
+  font-family: 'Pacifico', cursive;
+  font-size: 5rem;
+  color: #b3003b;
+  animation: floatIn 2s ease;
+}
+
+.scroll-hint {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  opacity: 0.7;
+  animation: bounce 2s infinite;
+}
+
+/* =========================
+   LANDING PAGE - VALENTINE SECTION
+   ========================= */
+.valentine {
+  padding: 100px 20px;
+  background: #fff0f5;
+}
+
+.valentine h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+button {
+  font-size: 1.3rem;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+#yesBtn {
+  background: #ff4d6d;
+  color: white;
+}
+
+#noBtn {
+  background: #ffd6dc;
+  color: #8b0000;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.response {
+  margin-top: 30px;
+  font-size: 1.3rem;
+}
+
+/* =========================
+   ANIMATIONS
+   ========================= */
+@keyframes floatIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+/* =========================
+   VALENTINE PAGE STYLES
+   ========================= */
+.valentine-page {
+  background: linear-gradient(180deg, #ffe4e9, #ffb6c1);
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* Title */
+.valentine-title {
+  font-family: 'Pacifico', cursive;
+  font-size: 3rem;
+  color: #b3003b;
+  margin-bottom: 20px;
+  animation: floatIn 1.5s ease;
+}
+
+/* Music button */
+.music-control {
+  margin-bottom: 30px;
+}
+
+.music-control button {
+  background: #ff4d6d;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: transform 0.2s ease;
+}
+
+.music-control button:hover {
+  transform: scale(1.1);
+}
+
+/* Carousel */
+.carousel {
+  position: relative;
+  max-width: 500px;
+  margin: 40px auto;
+}
+
+.carousel img {
+  width: 100%;
+  border-radius: 20px;
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}
+
+.carousel img.fade {
+  opacity: 0;
+}
+
+.nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 77, 109, 0.8);
+  color: white;
+  border-radius: 50%;
+  font-size: 2rem;
+  width: 50px;
+  height: 50px;
+  border: none;
+  cursor: pointer;
+}
+
+.prev { left: -25px; }
+.next { right: -25px; }
+
+.caption {
+  font-size: 1.2rem;
+  margin-top: 20px;
+}
+
+/* =========================
+   FLOATING HEARTS
+   ========================= */
+.hearts-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.heart {
+  position: absolute;
+  bottom: -20px;
+  font-size: 20px;
+  opacity: 0.7;
+  animation: floatUp linear forwards;
+  z-index: 2;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0) scale(1);
+    opacity: 0.7;
+  }
+  to {
+    transform: translateY(-110vh) scale(1.4);
+    opacity: 0;
+  }
+}
+
+/* =========================
+   CONTENT ABOVE HEARTS
+   ========================= */
+.valentine-page > :not(.hearts-container) {
+  position: relative;
+  z-index: 1;
+}
