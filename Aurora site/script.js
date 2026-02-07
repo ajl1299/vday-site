@@ -10,7 +10,7 @@ const noMessages = [
   "Hmm… try again 😏",
   "Wrong answer 😤💗",
   "I don’t think so 😌",
-  "Let’s rethink that 💞"
+  "Let’s rethink that 💞",
 ];
 
 if (yesBtn && noBtn && response) {
@@ -57,18 +57,18 @@ if (musicBtn && bgMusic) {
    ========================= */
 
 const images = [
-  "assets/photos/aurora1.jpeg",
-  "assets/photos/aurora2.jpg",
+  "assets/photos/aurora1.JPEG",
+  "assets/photos/aurora2.JPG",
   "assets/photos/aurora3.jpeg",
-  "assets/photos/aurora4.jpg",
-  "assets/photos/aurora5.jpeg",
+  "assets/photos/aurora4.JPG",
+  "assets/photos/aurora5.JPEG",
   "assets/photos/aurora6.jpeg",
   "assets/photos/aurora7.jpeg",
-  "assets/photos/aurora8.jpg",
-  "assets/photos/aurora9.jpeg",
-  "assets/photos/aurora10.jpg",
-  "assets/photos/aurora11.jpeg",
-  "assets/photos/aurora12.jpg"
+  "assets/photos/aurora8.JPG",
+  "assets/photos/aurora9.JPEG",
+  "assets/photos/aurora10.JPG",
+  "assets/photos/aurora11.JPEG",
+  "assets/photos/aurora12.JPG",
 ];
 
 const carouselImage = document.getElementById("carouselImage");
